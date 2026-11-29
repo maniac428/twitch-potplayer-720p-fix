@@ -6,13 +6,17 @@ Related project:
 
 - Chzzk PotPlayer yt-dlp installer: [chzzk-potplayer-ytdlp-installer](https://github.com/maniac428/chzzk-potplayer-ytdlp-installer)
 
+## 동작 예시 / Preview
+
+![Twitch 링크를 Streamlink로 PotPlayer에서 여는 흐름 / Twitch to PotPlayer via Streamlink](./readme-example.png)
+
 ## 한국어
 
 **Twitch PotPlayer 720p Fix**는 Twitch 방송을 PotPlayer에서 원본화질/source quality로 열기 위한 Windows용 실행 도구입니다.
 
 복잡한 브라우저 스크립트 방식은 제외했습니다. 초보자는 ZIP을 받은 뒤 `open-twitch-source.cmd`를 실행하고 Twitch 채널명이나 링크를 붙여넣으면 됩니다.
 
-### 필요한 것
+### 설치 전 준비
 
 | 항목 | 링크 |
 | --- | --- |
@@ -29,7 +33,7 @@ Related project:
 
 랜덤 블로그나 미러 사이트에서 설치 파일을 받지 마세요. 가장 효율 좋은 조합은 공식 PotPlayer 64비트 + 공식 Streamlink + 이 저장소 ZIP입니다.
 
-### 사용법
+### 설치 및 사용
 
 1. 최신 릴리스 ZIP을 받습니다.
 2. 압축을 풉니다.
@@ -68,7 +72,7 @@ open-twitch-source.cmd aceu
 
 The setup is intentionally simple. Download the ZIP, run `open-twitch-source.cmd`, then paste a Twitch channel name or URL.
 
-### Requirements
+### Before you install
 
 | Item | Link |
 | --- | --- |
@@ -85,7 +89,7 @@ Optional:
 
 Avoid random mirror sites. The practical sweet spot is official PotPlayer 64-bit + official Streamlink + this repository ZIP.
 
-### Usage
+### Installation and usage
 
 1. Download the latest release ZIP.
 2. Extract it.
