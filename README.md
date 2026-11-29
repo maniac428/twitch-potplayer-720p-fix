@@ -118,12 +118,6 @@ open-twitch-source.cmd aceu
 - It does not use your Twitch cookies or auth-token.
 - "No ads" means opening Twitch directly in PotPlayer may avoid web-player ad screens or UI in some setups. It is not a guaranteed permanent Twitch ad blocker.
 
-## Search Keywords / 검색 키워드
-
-한국어: 트위치 팟플레이어 720p 해결, 트위치 팟플레이어 1080p, 트위치 팟플레이어 원본화질, 트위치 팟플레이어 광고 없음, 팟플레이어 트위치 연결, 트위치 720p 제한, 한국 트위치 1080p 안됨, 러시아 트위치 1080p 안됨, Streamlink Twitch PotPlayer.
-
-English: Twitch PotPlayer 720p fix, Twitch PotPlayer 1080p, Twitch PotPlayer source quality, Twitch PotPlayer no ads, PotPlayer Twitch original quality, Streamlink Twitch PotPlayer, Korea Twitch 720p, Russia Twitch 720p.
-
 ## Credits
 
 The Twitch source playlist approach is inspired by [reyohoho/twitch_quality_proxy](https://github.com/reyohoho/twitch_quality_proxy).
@@ -131,3 +125,9 @@ The Twitch source playlist approach is inspired by [reyohoho/twitch_quality_prox
 ## License
 
 MIT
+
+---
+
+<sub>검색어 · Search keywords<br>
+한국어: 트위치 팟플레이어 연결 · 원본화질 재생 · 트위치 720p 문제 · 스트림링크 · 윈도우 실행기<br>
+English: Twitch PotPlayer launcher · source quality playback · Twitch 720p fix · Streamlink · Windows</sub>
